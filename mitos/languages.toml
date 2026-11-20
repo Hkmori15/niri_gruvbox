@@ -1,0 +1,65 @@
+[language-server.rust-analyzer.config]
+check.command = "clippy"
+cargo.features = "all"
+cargo.buildScripts.enable = true
+procMacro.enable = true
+diagnostics.experimental.enable = true
+inlayHints.typeHints.enable = true
+inlayHints.parameterHints.enable = true
+inlayHints.chainingHints.enable = true
+inlayHints.closingBraceHints.enable = true
+completion.autoself.enable = true
+hover.actions.enable = true
+
+[language-server.clangd]
+command = "/usr/bin/clangd-23"
+args = [
+  "--background-index",
+  "--clang-tidy",
+  "--completion-style=detailed",
+  "--all-scopes-completion",
+  "--header-insertion=iwyu",
+  "--pch-storage=memory",
+]
+
+[language-server.jailsp]
+command = "jailsp"
+args = ["--stdio"]
+
+[language-server.jailsp.config]
+trusted = true
+
+[[language]]
+name = "rust"
+auto-format = true
+
+[[language]]
+name = "c"
+auto-format = true
+language-servers = ["clangd"]
+
+[[language]]
+name = "cpp"
+auto-format = true
+language-servers = ["clangd"]
+
+[[language]]
+name = "toml"
+auto-format = true
+
+[[language]]
+name = "jai"
+scope = "source.jai"
+file-types = ["jai"]
+roots = ["build.jai", "first.jai", "main.jai", "module.jai", ".git"]
+shebangs = ["jai", "jaic", "jai-linux"]
+comment-token = "//"
+block-comment-tokens = { start = "/*", end = "*/" }
+indent = { tab-width = 4, unit = "    " }
+language-servers = ["jailsp"]
+auto-format = true
+grammar = "jai"
+
+[[grammar]]
+name = "jai"
+source = { git = "https://github.com/constantitus/tree-sitter-jai", rev = "master" }

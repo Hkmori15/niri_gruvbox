@@ -1,0 +1,91 @@
+theme = "gruvbox"
+
+[editor]
+line-number = "relative"
+mouse = true
+bufferline = "multiple"
+color-modes = true
+true-color = true
+undercurl = true
+cursorline = true
+auto-format = true
+scrolloff = 3
+completion-timeout = 30
+completion-trigger-len = 3
+preview-completion-insert = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.statusline]
+left = [
+  "mode",
+  "spinner",
+  "file-name",
+  "read-only-indicator",
+  "file-modification-indicator"
+]
+
+right = [
+  "diagnostics",
+  "selections",
+  "register",
+  "position",
+  "file-encoding",
+  "file-line-ending",
+  "file-type"
+]
+
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.indent-guides]
+render = true
+character = "┊"
+skip-levels = 1
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 23
+max-indent-retain = 30
+wrap-indicator = "↪ "
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+display-signature-help-docs = true
+
+[editor.lsp.references]
+include-declaration = false
+
+[editor.whitespace]
+render = "trailing"
+
+[editor.gutters]
+layout = ["diagnostics", "spacer", "line-numbers", "spacer", "diff"]
+
+[editor.file-picker]
+hidden = false
+
+[editor.smart-tab]
+enable = true
+
+[keys.normal]
+H = "goto_previous_buffer"
+L = "goto_next_buffer"
+space.w = ":write"
+space.q = ":buffer-close"
+C-h = "jump_view_left"
+C-j = "jump_view_down"
+C-k = "jump_view_up"
+C-l = "jump_view_right"
+
+[keys.normal."C-w"]
+q = ":quit"
+
+[keys.insert]
+"j" = { k = "normal_mode" }
+"k" = { j = "normal_mode" }
