@@ -118,6 +118,7 @@ environment {
 layout {
     // Set gaps around windows in logical pixels.
     gaps 15
+    background-color "#1a1510"
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -172,13 +173,14 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        active-color "#fabd2f"
+        active-color "#ffb454"
 
         // Color of the ring on inactive monitors.
         //
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "#282828"
+        inactive-color "#23211b"
+        urgent-color "#b8522e"
 
         // You can also use gradients. They take precedence over solid colors.
         // Gradients are rendered the same as CSS linear-gradient(angle, from, to).
@@ -203,11 +205,11 @@ layout {
         off
 
         width 4
-        active-color "#ffc87f"
-        inactive-color "#505050"
+        active-color "#ffb454"
+        inactive-color "#423529"
 
         // Color of the border around windows that request your attention.
-        urgent-color "#9b0000"
+        urgent-color "#b8522e"
 
         // Gradients can use a few different interpolation color spaces.
         // For example, this is a pastel rainbow gradient via in="oklch longer hue".
@@ -215,6 +217,16 @@ layout {
         // active-gradient from="#e5989b" to="#ffb4a2" angle=45 relative-to="workspace-view" in="oklch longer hue"
 
         // inactive-gradient from="#505050" to="#808080" angle=45 relative-to="workspace-view"
+    }
+
+    tab-indicator {
+        active-color "#90aec0"
+        inactive-color "#423529"
+        urgent-color "#b8522e"
+    }
+
+    insert-hint {
+        color "#ffb45480"
     }
 
     // You can enable drop shadows for windows.
@@ -267,6 +279,17 @@ layout {
     }
 }
 
+overview {
+    backdrop-color "#1a1510"
+}
+
+recent-windows {
+    highlight {
+        active-color "#57493cff"
+        urgent-color "#b8522eff"
+    }
+}
+
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
@@ -281,6 +304,7 @@ spawn-at-startup "/usr/libexec/xdg-desktop-portal"
 spawn-at-startup "/usr/libexec/xdg-desktop-portal-gnome"
 spawn-at-startup "xwayland-satellite"
 spawn-at-startup "swaybg" "-m" "fill" "-i" "/home/void-hkmori/Wallpaper/shinobu.jpg"
+spawn-at-startup "foot" "--server"
 spawn-at-startup "eww" "open" "bar"
 spawn-at-startup "swayosd-server"
 spawn-at-startup "dunst"
@@ -326,16 +350,6 @@ animations {
 // Find more information on the wiki:
 // https://yalter.github.io/niri/Configuration:-Window-Rules
 
-// Work around WezTerm's initial configure bug
-// by setting an empty default-column-width.
-window-rule {
-    // This regular expression is intentionally made as specific as possible,
-    // since this is the default config, and we want no false positives.
-    // You can get away with just app-id="wezterm" if you want.
-    match app-id=r#"^org\.wezfurlong\.wezterm$"#
-    default-column-width {}
-}
-
 // Open the Firefox picture-in-picture player as floating by default.
 window-rule {
     // This app-id regular expression will work for both:
@@ -380,7 +394,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+Return hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
+    Mod+Return hotkey-overlay-title="Open a Terminal: foot" { spawn "footclient"; }
     Mod+D hotkey-overlay-title="Run an Application: rofi" { spawn "rofi" "-show" "drun"; }
     // Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 

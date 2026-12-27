@@ -34,8 +34,8 @@ button:backdrop {
 .cpu-widget,
 .memory-widget,
 .disk-widget {
-  background-color: #282828;
-  border: 1px solid #665c54;
+  background-color: #23211b;
+  border: 1px solid #57493c;
   padding: 3px 13px;
   margin: 8px 5px;
 }
@@ -46,7 +46,7 @@ button:backdrop {
 
 window box.workspace-widget button.workspace-btn {
   padding: 0px 4px;
-  color: #928374;
+  color: #94877a;
   background-color: transparent;
   background-image: none;
   border-style: none;
@@ -57,13 +57,13 @@ window box.workspace-widget button.workspace-btn {
 }
 
 window box.workspace-widget button.workspace-btn:hover {
-  background-color: #3c3836;
+  background-color: #332b22;
   background-image: none;
 }
 
 window box.workspace-widget button.workspace-btn.active {
-  color: #83a598;
-  background-color: #504945;
+  color: #90aec0;
+  background-color: #423529;
   background-image: none;
 }
 
@@ -72,7 +72,7 @@ window box.workspace-widget button.workspace-btn.empty {
 }
 
 .workspace-widget .workspace-btn .column-indicator {
-  background-color: #7c6f64;
+  background-color: #786b5e;
   min-width: 5px;
   min-height: 10px;
   margin: 0px 3px;
@@ -80,11 +80,11 @@ window box.workspace-widget button.workspace-btn.empty {
 }
 
 .workspace-widget .workspace-btn .column-indicator.focused {
-  background-color: #83a598;
+  background-color: #90aec0;
 }
 
 .clock-widget {
-  color: #8ec07c;
+  color: #96b898;
 }
 
 .cpu-widget,
@@ -95,13 +95,13 @@ window box.workspace-widget button.workspace-btn.empty {
 }
 
 .cpu-widget {
-  color: #fe8019;
+  color: #ff8f40;
 }
 
 .memory-widget {
-  color: #b8bb26;
+  color: #b4bc78;
 }
 
 .disk-widget {
-  color: #fabd2f;
+  color: #ffb454;
 }

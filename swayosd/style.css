@@ -1,7 +1,7 @@
 window {
    border-radius: 18px;
-   background: #282828;
-   border: 3px solid #fe8019;
+   background: #23211b;
+   border: 3px solid #ff8f40;
 }
 
 #container {
@@ -19,14 +19,14 @@ trough {
 }
 
 trough {
-   background-color: #504945;
+   background-color: #423529;
 }
 
 progress {
-   background-color: #ebdbb2;
+   background-color: #bfbdb6;
 }
 
 label {
-   color: #ebdbb2;
+   color: #bfbdb6;
    font-weight: bold;
 }
