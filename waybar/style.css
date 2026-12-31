@@ -18,7 +18,7 @@
 @define-color coral #f49090;
 
 * {
-  font-family: "Iosevka Term", "Symbols Nerd Font", monospace;
+  font-family: "Iosevka", "Symbols Nerd Font", monospace;
   font-size: 11px;
   font-weight: 500;
   min-height: 0;

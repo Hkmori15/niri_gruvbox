@@ -1,9 +1,9 @@
-@theme "/usr/share/rofi/themes/gruvbox-dark.rasi"
+@theme "~/.config/rofi/warm-burnout-dark.rasi"
 
 configuration {
-  modi: "drun,run";
+  modi: "drun,run,window";
   show-icons: true;
-  font: "JetBrains Mono Nerd Font 13";
+  font: "Iosevka 11";
   icon-theme: "Gruvbox-Plus-Dark";
   drun-display-format: "{name}";
 }
