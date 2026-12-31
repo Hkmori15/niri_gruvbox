@@ -1,0 +1,165 @@
+@define-color bg #1a1510;
+@define-color surface #261f18;
+@define-color surface_alt #332a21;
+@define-color border #3d3228;
+@define-color fg #bfbdb6;
+@define-color cream #faf6f0;
+@define-color stone #b4a89c;
+@define-color muted #6e5f50;
+@define-color copper #b8522e;
+@define-color orange #ff8f40;
+@define-color amber #ffb454;
+@define-color peach #f29668;
+@define-color gold #f5c56e;
+@define-color terracotta #dc9e92;
+@define-color sage #b4bc78;
+@define-color patina #90aec0;
+@define-color mauve #d4a8b8;
+@define-color coral #f49090;
+
+* {
+  font-family: "Iosevka Term", "Symbols Nerd Font", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  min-height: 0;
+  border: none;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: @fg;
+}
+
+#workspaces,
+#clock,
+#hardware,
+#status,
+#tray {
+  background: alpha(@bg, 0.95);
+  border: 1px solid @border;
+  border-radius: 8px;
+  padding: 3px 5px;
+}
+
+#workspaces {
+  padding: 3px 5px;
+}
+
+#workspaces button {
+  min-width: 0;
+  padding: 3px 8px;
+  margin: 1px 3px;
+  border-radius: 8px;
+  background: transparent;
+  color: @stone;
+  font-weight: 500;
+  transition: background 130ms ease, color 130ms ease;
+}
+
+#workspaces button.empty {
+  color: @muted;
+}
+
+#workspaces button:hover {
+  background: @surface_alt;
+  color: @amber;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+  background: @copper;
+  color: @cream;
+  font-weight: 800;
+}
+
+#workspaces button.urgent {
+  background: @coral;
+  color: @bg;
+  font-weight: 800;
+}
+
+#clock {
+  color: @amber;
+  font-weight: 500;
+  padding: 3px 15px;
+  transition: background 130ms ease, color 130ms ease;
+}
+
+#clock:hover {
+  background: @surface_alt;
+  color: @gold;
+}
+
+#cpu,
+#memory,
+#network,
+#language {
+  padding: 3px 10px;
+  margin: 1px 1px;
+  border-radius: 8px;
+  background: transparent;
+  transition: background 130ms ease, color 130ms ease;
+}
+
+#cpu:hover,
+#memory:hover,
+#network:hover,
+#language:hover {
+  background: @surface_alt;
+}
+
+#cpu {
+  color: @terracotta;
+}
+
+#memory {
+  color: @mauve;
+}
+
+#network {
+  color: @sage;
+}
+
+#network.disconnected {
+  color: @coral;
+}
+
+#language {
+  color: @patina;
+  font-weight: 500;
+}
+
+#language.us {
+  color: @amber;
+}
+
+#tray {
+  padding: 3px 10px;
+}
+
+#tray > * {
+  background: transparent;
+  border: none;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+  background: alpha(@coral, 0.23);
+}
+
+tooltip {
+  background: alpha(@bg, 0.98);
+  border: 1px solid @border;
+  border-radius: 8px;
+  color: @fg;
+}
+
+tooltip label {
+  padding: 5px 10px;
+  color: @fg;
+}
