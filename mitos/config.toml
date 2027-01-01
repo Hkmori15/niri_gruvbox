@@ -1,4 +1,4 @@
-theme = "gruvbox"
+theme = "melange-dark"
 
 [editor]
 line-number = "relative"
@@ -20,23 +20,9 @@ normal = "block"
 select = "underline"
 
 [editor.statusline]
-left = [
-  "mode",
-  "spinner",
-  "file-name",
-  "read-only-indicator",
-  "file-modification-indicator"
-]
+left = ["mode", "spinner", "file-name", "read-only-indicator", "file-modification-indicator"]
 
-right = [
-  "diagnostics",
-  "selections",
-  "register",
-  "position",
-  "file-encoding",
-  "file-line-ending",
-  "file-type"
-]
+right = ["diagnostics", "selections", "register", "position", "file-encoding", "file-line-ending", "file-type"]
 
 mode.normal = "NORMAL"
 mode.insert = "INSERT"

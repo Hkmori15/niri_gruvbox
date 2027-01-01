@@ -1,4 +1,4 @@
-@theme "~/.config/rofi/warm-burnout-dark.rasi"
+@theme "~/.config/rofi/melange-dark.rasi"
 
 configuration {
   modi: "drun,run,window";

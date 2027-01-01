@@ -118,7 +118,7 @@ environment {
 layout {
     // Set gaps around windows in logical pixels.
     gaps 15
-    background-color "#1a1510"
+    background-color "#292522"
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -173,14 +173,14 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        active-color "#ffb454"
+        active-color "#ebc06d"
 
         // Color of the ring on inactive monitors.
         //
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "#23211b"
-        urgent-color "#b8522e"
+        inactive-color "#34302c"
+        urgent-color "#d47766"
 
         // You can also use gradients. They take precedence over solid colors.
         // Gradients are rendered the same as CSS linear-gradient(angle, from, to).
@@ -205,11 +205,11 @@ layout {
         off
 
         width 4
-        active-color "#ffb454"
-        inactive-color "#423529"
+        active-color "#ebc06d"
+        inactive-color "#403a36"
 
         // Color of the border around windows that request your attention.
-        urgent-color "#b8522e"
+        urgent-color "#d47766"
 
         // Gradients can use a few different interpolation color spaces.
         // For example, this is a pastel rainbow gradient via in="oklch longer hue".
@@ -220,13 +220,13 @@ layout {
     }
 
     tab-indicator {
-        active-color "#90aec0"
-        inactive-color "#423529"
-        urgent-color "#b8522e"
+        active-color "#89b3b6"
+        inactive-color "#403a36"
+        urgent-color "#d47766"
     }
 
     insert-hint {
-        color "#ffb45480"
+        color "#ebc06d80"
     }
 
     // You can enable drop shadows for windows.
@@ -280,13 +280,13 @@ layout {
 }
 
 overview {
-    backdrop-color "#1a1510"
+    backdrop-color "#292522"
 }
 
 recent-windows {
     highlight {
-        active-color "#57493cff"
-        urgent-color "#b8522eff"
+        active-color "#867462ff"
+        urgent-color "#d47766ff"
     }
 }
 

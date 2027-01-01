@@ -14,23 +14,23 @@ $character"""
 
 [directory]
 format = "[$path]($style) "
-style = "bold #90aec0"
+style = "bold #89b3b6"
 truncation_length = 5
 truncate_to_repo = true
 
 [character]
-success_symbol = "[❯](bold #b4bc78)"
-error_symbol = "[❯](bold #f49090)"
-vimcmd_symbol = "[❮](bold #ffb454)"
+success_symbol = "[❯](bold #85b695)"
+error_symbol = "[❯](bold #d47766)"
+vimcmd_symbol = "[❮](bold #ebc06d)"
 
 [git_branch]
 format = "on [$symbol$branch]($style) "
 symbol = " "
-style = "bold #b4a89c"
+style = "bold #c1a78e"
 
 [git_status]
-format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](bold #bfbdb6) ($ahead_behind$stashed)]($style) "
-style = "bold #96b898"
+format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](bold #ece1d7) ($ahead_behind$stashed)]($style) "
+style = "bold #78997a"
 conflicted = "​"
 untracked = "​"
 modified = "​"
@@ -41,8 +41,8 @@ stashed = "≡"
 
 [git_state]
 format = '\([$state( $progress_current/$progress_total)]($style)\) '
-style = "bold #b4a89c"
+style = "bold #c1a78e"
 
 [cmd_duration]
 format = "took [$duration]($style) "
-style = "bold #ff8f40"
+style = "bold #e49b5d"

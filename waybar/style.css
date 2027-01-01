@@ -1,21 +1,21 @@
-@define-color bg #1a1510;
-@define-color surface #261f18;
-@define-color surface_alt #332a21;
-@define-color border #3d3228;
-@define-color fg #bfbdb6;
-@define-color cream #faf6f0;
-@define-color stone #b4a89c;
-@define-color muted #6e5f50;
-@define-color copper #b8522e;
-@define-color orange #ff8f40;
-@define-color amber #ffb454;
-@define-color peach #f29668;
-@define-color gold #f5c56e;
-@define-color terracotta #dc9e92;
-@define-color sage #b4bc78;
-@define-color patina #90aec0;
-@define-color mauve #d4a8b8;
-@define-color coral #f49090;
+@define-color bg #292522;
+@define-color surface #34302c;
+@define-color surface_alt #403a36;
+@define-color border #403a36;
+@define-color fg #ece1d7;
+@define-color cream #ece1d7;
+@define-color stone #c1a78e;
+@define-color muted #867462;
+@define-color copper #e49b5d;
+@define-color orange #e49b5d;
+@define-color amber #ebc06d;
+@define-color peach #e49b5d;
+@define-color gold #ebc06d;
+@define-color terracotta #bd8183;
+@define-color sage #85b695;
+@define-color patina #89b3b6;
+@define-color mauve #cf9bc2;
+@define-color coral #d47766;
 
 * {
   font-family: "Iosevka", "Symbols Nerd Font", monospace;
@@ -69,7 +69,7 @@ window#waybar {
 #workspaces button.active,
 #workspaces button.focused {
   background: @copper;
-  color: @cream;
+  color: @bg;
   font-weight: 800;
 }
 
@@ -88,7 +88,7 @@ window#waybar {
 
 #clock:hover {
   background: @surface_alt;
-  color: @gold;
+  color: @cream;
 }
 
 #cpu,
